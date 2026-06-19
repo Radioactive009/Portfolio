@@ -62,13 +62,22 @@ export default function Navigation() {
             ))}
           </div>
 
-          <GlowButton 
-            onClick={() => scrollTo("#contact")} 
-            variant="primary" 
-            className="px-6 py-2.5 text-[10px]"
-          >
-            Hire Me
-          </GlowButton>
+          <div className="flex items-center gap-3">
+            <GlowButton 
+              href="/resume.pdf" 
+              variant="ghost" 
+              className="px-5 py-2.5 text-[10px]"
+            >
+              Resume
+            </GlowButton>
+            <GlowButton 
+              onClick={() => scrollTo("#contact")} 
+              variant="primary" 
+              className="px-5 py-2.5 text-[10px]"
+            >
+              Hire Me
+            </GlowButton>
+          </div>
         </div>
       </motion.nav>
       
