@@ -6,10 +6,10 @@ import { Text } from "@react-three/drei";
 import * as THREE from "three";
 
 const TECH_LABELS = [
-  "Python", "PyTorch", "LangChain", "FAISS",
-  "RAG", "BERT", "Llama", "NLP",
-  "Next.js", "React", "Node.js", "OpenAI",
-  "HuggingFace", "TensorFlow", "MongoDB", "NumPy",
+  "Python", "FastAPI", "LangChain", "LangGraph",
+  "RAG", "FAISS", "ChromaDB", "pgvector",
+  "PostgreSQL", "MongoDB", "NLP", "BERT",
+  "LLMs", "LoRA", "Streamlit", "React",
 ];
 
 interface LabelProps {

@@ -18,26 +18,28 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Kislay Kumar — AI Engineer",
+  title: "Kislay Kumar — AI & Software Engineer",
   description:
-    "AI Engineer specializing in production-ready AI systems, RAG pipelines, multi-agent orchestration, and NLP intelligence. Building systems that convert unstructured data into actionable intelligence.",
+    "AI & Software Engineer specializing in Generative AI applications, RAG pipelines, and multi-agent systems. Final-year B.Tech Computer Science student at BML Munjal University.",
   keywords: [
-    "AI Engineer",
-    "NLP",
+    "AI & Software Engineer",
+    "Generative AI",
     "RAG",
     "LangChain",
+    "LangGraph",
     "FAISS",
+    "pgvector",
     "Multi-Agent",
     "LLM",
     "Kislay Kumar",
-    "Machine Learning",
     "Python",
+    "FastAPI",
   ],
   authors: [{ name: "Kislay Kumar" }],
   openGraph: {
-    title: "Kislay Kumar — AI Engineer",
+    title: "Kislay Kumar — AI & Software Engineer",
     description:
-      "Building production-ready AI systems that convert unstructured data into actionable intelligence.",
+      "Building Generative AI applications, RAG pipelines, and multi-agent systems.",
     type: "website",
   },
 };

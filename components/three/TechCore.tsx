@@ -6,9 +6,9 @@ import { Float, Text, Icosahedron, MeshDistortMaterial, PerspectiveCamera } from
 import * as THREE from "three";
 
 const skills = [
-  "RAG", "Python", "PyTorch", "LangChain", 
-  "BERT", "Node.js", "HuggingFace", "React", 
-  "FAISS", "MongoDB", "TensorFlow", "OpenAI"
+  "RAG", "Python", "FastAPI", "LangChain",
+  "LangGraph", "BERT", "FAISS", "ChromaDB",
+  "PostgreSQL", "MongoDB", "Streamlit", "React"
 ];
 
 function FloatingLabels() {

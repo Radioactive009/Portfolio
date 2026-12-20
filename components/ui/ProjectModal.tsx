@@ -93,10 +93,13 @@ export default function ProjectModal({ project, isOpen, onClose }: ProjectModalP
               </div>
 
               <div className="space-y-6 text-white/60 leading-relaxed text-base">
-                <p>{project.description}</p>
-                <p>
-                  This system was architected to handle high-fidelity data processing with a focus on reliability and speed. By leveraging modern AI paradigms, it provides a seamless interface between raw data and actionable intelligence.
-                </p>
+                {project.details?.length ? (
+                  project.details.map((detail: string) => (
+                    <p key={detail}>{detail}</p>
+                  ))
+                ) : (
+                  <p>{project.description}</p>
+                )}
               </div>
 
               <div className="flex flex-wrap gap-4 pt-12">
@@ -105,9 +108,11 @@ export default function ProjectModal({ project, isOpen, onClose }: ProjectModalP
                     Launch Live Site
                   </GlowButton>
                 )}
-                <GlowButton variant="ghost" href="https://github.com/Radioactive009">
-                  View Repository
-                </GlowButton>
+                {project.githubUrl && (
+                  <GlowButton variant="ghost" href={project.githubUrl}>
+                    View Repository
+                  </GlowButton>
+                )}
               </div>
             </div>
           </motion.div>

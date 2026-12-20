@@ -50,7 +50,7 @@ export default function Hero() {
           className="mb-8"
         >
           <span className="px-4 py-2 rounded-full border border-white/5 bg-white/5 text-[10px] font-bold tracking-[0.4em] uppercase text-white/40">
-            AI Engineer & Architect
+            AI & Software Engineer
           </span>
         </motion.div>
 
@@ -73,9 +73,9 @@ export default function Hero() {
           className="mb-14 max-w-2xl mx-auto"
         >
           <p className="text-white/40 text-sm md:text-base leading-relaxed font-medium">
-            Building production-ready systems at the intersection of AI & Engineering.
+            Building Generative AI applications, RAG pipelines, and multi-agent systems.
             <br />
-            Transforming unstructured data into <span className="text-neon-blue">actionable intelligence</span>.
+            Focused on <span className="text-neon-blue">scalable solutions</span> to real-world problems.
           </p>
         </motion.div>
 
